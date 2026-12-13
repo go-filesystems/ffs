@@ -1,6 +1,6 @@
-github.com/go-filesystems/interface v0.5.0 h1:AsbSXYG5cp497Ki0Ez88s8wwrVEmeRmFLd40T4d3UwA=
-github.com/go-filesystems/interface v0.5.0/go.mod h1:u9v8mvapNV8djzObwCECdyd2g6JBU6HNTR4EAqxOn6U=
-github.com/go-filesystems/ufs v0.5.0 h1:tjOod0/Yiqf7jS8jFnHqz2TIoEwziv6hGdk+s2rSJR8=
-github.com/go-filesystems/ufs v0.5.0/go.mod h1:dnOwyM4S6rEIkTP5to5VRvi6lZmnP0c8A5YouV9UVgg=
+github.com/go-filesystems/interface v0.6.0 h1:+7nA5FHgs/B03rZ9p81bkm0+6ew9fEntTFK8L5Uu6pk=
+github.com/go-filesystems/interface v0.6.0/go.mod h1:u9v8mvapNV8djzObwCECdyd2g6JBU6HNTR4EAqxOn6U=
+github.com/go-filesystems/ufs v0.5.1 h1:qmQV6t+43S85muTjI10iZFTwKEv0wJCYgBR9Tzs5OgY=
+github.com/go-filesystems/ufs v0.5.1/go.mod h1:9UzKX5Hx2HcAcu9B1zjivWfW1tQ98/ua6uUVMI49Flo=
 github.com/go-volumes/safeio v0.1.1 h1:BT53dga6elF3A8QXxzZcz/Xclbb3FrpPfKjyL7k1X0E=
 github.com/go-volumes/safeio v0.1.1/go.mod h1:Xitv1BsPmFxrxxlkHNBZ4PIA+5lbf3F6N/+7ecsHFnY=
